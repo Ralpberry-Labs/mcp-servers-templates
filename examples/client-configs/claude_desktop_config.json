@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "notes-ts": {
+      "command": "node",
+      "args": ["/absolute/path/to/templates/typescript/dist/index.js"]
+    },
+    "notes-py": {
+      "command": "uv",
+      "args": ["run", "--directory", "/absolute/path/to/templates/python", "notes-mcp-server"],
+      "env": { "NOTES_FILE": "/absolute/path/to/notes.json" }
+    }
+  }
+}

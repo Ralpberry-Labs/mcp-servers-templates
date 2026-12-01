@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "notes": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["${workspaceFolder}/templates/typescript/dist/index.js"]
+    }
+  }
+}

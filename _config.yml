@@ -1,0 +1,6 @@
+title: "MCP Servers Templates: Starter Kits for Building MCP Servers in TypeScript and Python"
+description: "MCP servers templates: tested starter kits for building Model Context Protocol servers in TypeScript (@modelcontextprotocol/server v2) and Python (mcp 2.x MCPServer) with tools, resources, prompts, stdio/HTTP and a v1-to-v2 migration guide."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

@@ -1,0 +1,5 @@
+{
+  "description": "MCP servers templates: tested starter kits for building Model Context Protocol servers in TypeScript (@modelcontextprotocol/server v2) and Python (mcp 2.x MCPServer) with tools, resources, prompts, stdio/HTTP and a v1-to-v2 migration guide.",
+  "topics": ["mcp-servers", "mcp", "model-context-protocol", "mcp-server", "mcp-server-template", "typescript", "python", "claude", "ai-agents", "llm-tools", "starter-template", "boilerplate", "claude-code"],
+  "pages": true
+}
